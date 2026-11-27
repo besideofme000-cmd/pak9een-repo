@@ -1,0 +1,23 @@
+<settings version="2">
+    <section id="pvr.iptvsimple">
+        <category id="general">
+            <!-- Pak9een Curated M3U Playlist Location -->
+            <setting id="m3uPathType" default="true">0</setting> <!-- 0 = Local File, 1 = Remote URL -->
+            <setting id="m3uPath">/storage/.kodi/userdata/playlists/pak9een_master.m3u</setting>
+            <setting id="m3uUrl">https://raw.githubusercontent.com/pak9een-repo/repository.pak9een/main/m3u/pak9een_master.m3u</setting>
+            <setting id="m3uCache" default="true">true</setting>
+            <setting id="startNum" default="true">1</setting>
+        </category>
+        <category id="epg">
+            <!-- Electronic Programme Guide (EPG) -->
+            <setting id="epgPathType" default="true">1</setting> <!-- 1 = Remote URL -->
+            <setting id="epgUrl">https://raw.githubusercontent.com/pak9een-repo/repository.pak9een/main/m3u/pak9een_guide.xml</setting>
+            <setting id="epgCache" default="true">true</setting>
+            <setting id="epgTimeShift" default="true">0</setting>
+        </category>
+        <category id="channels">
+            <setting id="channelLogosPath">/storage/.kodi/addons/skin.pak9een/media/logos/</setting>
+            <setting id="channelLogosFromM3U" default="true">true</setting>
+        </category>
+    </section>
+</settings>

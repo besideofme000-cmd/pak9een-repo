@@ -1,0 +1,12 @@
+<settings version="2">
+    <section id="service.subtitles.a4ksubtitles">
+        <category id="general">
+            <setting id="service" default="true">true</setting>
+            <!-- Auto-download Malay (ms) and English (en) -->
+            <setting id="language1">ms</setting>
+            <setting id="language2">en</setting>
+            <setting id="auto_download">true</setting>
+            <setting id="notification">true</setting>
+        </category>
+    </section>
+</settings>

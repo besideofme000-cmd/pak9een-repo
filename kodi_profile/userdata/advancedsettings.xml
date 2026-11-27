@@ -1,0 +1,23 @@
+<advancedsettings version="1.0">
+    <!-- Pak9een TVBox High-Performance Optimizations for GMKTEC NucBox KB1 (J4125 / 8GB RAM) -->
+    
+    <!-- Video Buffer & Cache (Zero Stutter on 4K/FHD Live Streaming) -->
+    <cache>
+        <buffermode>1</buffermode> <!-- Buffer all internet streams, HTTP, HTTPS, M3U8 -->
+        <memorysize>134217728</memorysize> <!-- 128MB RAM cache buffer (uses ~384MB RAM, perfectly safe for 8GB RAM) -->
+        <readfactor>20</readfactor> <!-- Pre-fills cache 20x faster than playback speed -->
+    </cache>
+
+    <!-- Network Timeout Adjustments for Stable IPTV -->
+    <network>
+        <curlclienttimeout>15</curlclienttimeout>
+        <curllowspeedtime>15</curllowspeedtime>
+        <curlretries>3</curlretries>
+    </network>
+
+    <!-- Splash Screen Configuration -->
+    <splash>true</splash>
+
+    <!-- Logging Optimizations (Saves eMMC write cycles) -->
+    <loglevel hide="true">-1</loglevel>
+</advancedsettings>

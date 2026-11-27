@@ -1,0 +1,43 @@
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/pak9een-repo/assets/main/epg/pak9een_guide.xml"
+# Pak9een TVBox Official Curated Playlist
+# Reverse Engineered & Rebranded (REA Engine)
+
+#EXTINF:-1 tvg-id="TV1.my" tvg-name="[Pak9een] RTM TV1 HD" tvg-logo="https://raw.githubusercontent.com/pak9een-repo/assets/main/logos/tv1.png" group-title="Malaysia TV",[Pak9een] RTM TV1 HD
+https://d25tgymtnqzu8s.cloudfront.net/so/hls/tv1/index.m3u8
+
+#EXTINF:-1 tvg-id="TV2.my" tvg-name="[Pak9een] RTM TV2 HD" tvg-logo="https://raw.githubusercontent.com/pak9een-repo/assets/main/logos/tv2.png" group-title="Malaysia TV",[Pak9een] RTM TV2 HD
+https://d25tgymtnqzu8s.cloudfront.net/so/hls/tv2/index.m3u8
+
+#EXTINF:-1 tvg-id="TVOkey.my" tvg-name="[Pak9een] TV Okey HD" tvg-logo="https://raw.githubusercontent.com/pak9een-repo/assets/main/logos/okey.png" group-title="Malaysia TV",[Pak9een] TV Okey HD
+https://d25tgymtnqzu8s.cloudfront.net/so/hls/okey/index.m3u8
+
+#EXTINF:-1 tvg-id="BeritaRTM.my" tvg-name="[Pak9een] Berita RTM" tvg-logo="https://raw.githubusercontent.com/pak9een-repo/assets/main/logos/berita_rtm.png" group-title="Malaysia TV",[Pak9een] Berita RTM
+https://d25tgymtnqzu8s.cloudfront.net/so/hls/berita/index.m3u8
+
+#EXTINF:-1 tvg-id="SukanRTM.my" tvg-name="[Pak9een] Sukan RTM" tvg-logo="https://raw.githubusercontent.com/pak9een-repo/assets/main/logos/sukan_rtm.png" group-title="Malaysia TV",[Pak9een] Sukan RTM
+https://d25tgymtnqzu8s.cloudfront.net/so/hls/sukan/index.m3u8
+
+#EXTINF:-1 tvg-id="BernamaTV.my" tvg-name="[Pak9een] Bernama TV" tvg-logo="https://raw.githubusercontent.com/pak9een-repo/assets/main/logos/bernamatv.png" group-title="Malaysia TV",[Pak9een] Bernama TV
+https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e83ba5333e1e12d466146141a0e74e4450c2/bernama-prod/index.m3u8
+
+#EXTINF:-1 tvg-id="TVS.my" tvg-name="[Pak9een] TVS (Sarawak Media)" tvg-logo="https://raw.githubusercontent.com/pak9een-repo/assets/main/logos/tvs.png" group-title="Malaysia TV",[Pak9een] TVS (Sarawak Media)
+https://d2557997m7s6wh.cloudfront.net/out/v1/9a45e31705ec4dfc8ef3e4a2d126aeaa/index.m3u8
+
+#EXTINF:-1 tvg-id="CNA.sg" tvg-name="[Pak9een] CNA International HD" tvg-logo="https://raw.githubusercontent.com/pak9een-repo/assets/main/logos/cna.png" group-title="International TV",[Pak9een] CNA International HD
+https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43a7bb6a258752b7b212/index.m3u8
+
+#EXTINF:-1 tvg-id="AlJazeeraEnglish.qa" tvg-name="[Pak9een] Al Jazeera English HD" tvg-logo="https://raw.githubusercontent.com/pak9een-repo/assets/main/logos/aljazeera.png" group-title="International TV",[Pak9een] Al Jazeera English HD
+https://live-hls-web-aje.getaj.net/AJE/03.m3u8
+
+#EXTINF:-1 tvg-id="DWEnglish.de" tvg-name="[Pak9een] DW News English" tvg-logo="https://raw.githubusercontent.com/pak9een-repo/assets/main/logos/dw.png" group-title="International TV",[Pak9een] DW News English
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
+
+#EXTINF:-1 tvg-id="NHKWorldJapan.jp" tvg-name="[Pak9een] NHK World Japan" tvg-logo="https://raw.githubusercontent.com/pak9een-repo/assets/main/logos/nhk.png" group-title="International TV",[Pak9een] NHK World Japan
+https://b-nhkworld.akamaized.net/hls/live/2014421/nhkworld-tv/index_1180k.m3u8
+
+#EXTINF:-1 tvg-id="EuronewsEnglish.fr" tvg-name="[Pak9een] Euronews HD" tvg-logo="https://raw.githubusercontent.com/pak9een-repo/assets/main/logos/euronews.png" group-title="International TV",[Pak9een] Euronews HD
+https://euronews-euronews-world-1-au.samsung.wurl.com/manifest/playlist.m3u8
+
+#EXTINF:-1 tvg-id="RedBullTV.at" tvg-name="[Pak9een] Red Bull Sports & Action" tvg-logo="https://raw.githubusercontent.com/pak9een-repo/assets/main/logos/redbull.png" group-title="Movies & Sports",[Pak9een] Red Bull Sports & Action
+https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
+

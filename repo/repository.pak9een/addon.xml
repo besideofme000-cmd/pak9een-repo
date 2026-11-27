@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="repository.pak9een" name="Pak9een TVBox Repo" version="1.0.0" provider-name="Pak9een">
+    <extension point="xbmc.addon.repository" name="Pak9een TVBox Official Repository">
+        <dir>
+            <info compressed="false">https://raw.githubusercontent.com/pak9een-repo/repository.pak9een/main/repo/addons.xml</info>
+            <checksum>https://raw.githubusercontent.com/pak9een-repo/repository.pak9een/main/repo/addons.xml.md5</checksum>
+            <datadir zip="true">https://raw.githubusercontent.com/pak9een-repo/repository.pak9een/main/repo/</datadir>
+        </dir>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en">Official Add-on Repository for Pak9een TVBox</summary>
+        <summary lang="ms">Repositori Pengaya Rasmi untuk Pak9een TVBox</summary>
+        <description lang="en">Exclusive repository providing official skins, IPTV integrations, subtitle engines, and utility add-ons designed for Pak9een TVBox ecosystem.</description>
+        <description lang="ms">Repositori eksklusif yang menyediakan skin rasmi, integrasi IPTV, enjin sarikata, dan pengaya utiliti khas untuk ekosistem Pak9een TVBox.</description>
+        <disclaimer lang="en">Provided solely for Pak9een hardware ecosystem.</disclaimer>
+        <disclaimer lang="ms">Disediakan khas untuk ekosistem perkakasan Pak9een sahaja.</disclaimer>
+        <platform>all</platform>
+        <assets>
+            <icon>icon.png</icon>
+            <fanart>fanart.jpg</fanart>
+        </assets>
+    </extension>
+</addon>

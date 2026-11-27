@@ -1,0 +1,34 @@
+<settings version="2">
+    <!-- Pak9een Default GUI Configuration -->
+    <section id="lookandfeel">
+        <setting id="skin">skin.pak9een</setting>
+        <setting id="skin.font">Default</setting>
+        <setting id="skin.theme">Textures.xbt</setting>
+        <setting id="skin.colors">defaults.xml</setting>
+        <setting id="enablessaver">true</setting>
+        <setting id="screensaver.mode">screensaver.picture.slideshow</setting>
+        <setting id="screensaver.time">10</setting>
+    </section>
+    <section id="locale">
+        <!-- Default Region & Subtitle Preferences -->
+        <setting id="language">resource.language.en_gb</setting>
+        <setting id="country">Malaysia</setting>
+        <setting id="timezone">Asia/Kuala_Lumpur</setting>
+        <setting id="timezonecountry">Malaysia</setting>
+        <setting id="audiolanguage">original</setting>
+        <setting id="subtitlelanguage">ms</setting>
+    </section>
+    <section id="subtitles">
+        <!-- Automated Malay & English Subtitles -->
+        <setting id="languages">Malay,English</setting>
+        <setting id="defaultservice">service.subtitles.a4ksubtitles</setting>
+        <setting id="custompath">/storage/.kodi/userdata/subtitles/</setting>
+        <setting id="downloadpath">/storage/.kodi/userdata/subtitles/</setting>
+        <setting id="color">ff00ff88</setting> <!-- Cyber Green Subtitles -->
+        <setting id="height">32</setting>
+    </section>
+    <section id="pvrmenu">
+        <setting id="displaychannelnumber">true</setting>
+        <setting id="closechannelosdontimeout">true</setting>
+    </section>
+</settings>

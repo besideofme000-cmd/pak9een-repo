@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window>
+    <defaultcontrol always="true">9000</defaultcontrol>
+    <onload>SetProperty(Pak9eenLoaded,true,home)</onload>
+    <controls>
+        <!-- Background: Deep Cyber Dark #060a0f with Cyber Grid -->
+        <control type="image">
+            <left>0</left>
+            <top>0</top>
+            <width>1920</width>
+            <height>1080</height>
+            <texture>fanart.jpg</texture>
+            <aspectratio>scale</aspectratio>
+        </control>
+
+        <!-- Subtle Dark Overlay for high contrast -->
+        <control type="image">
+            <left>0</left>
+            <top>0</top>
+            <width>1920</width>
+            <height>1080</height>
+            <texture colordiffuse="cc060a0f">colors/black.png</texture>
+        </control>
+
+        <!-- Common Header with Pak9een Branding & Live Clock -->
+        <include>Pak9eenCommonHeader</include>
+
+        <!-- Main Center Hub: 6 3D Neon Cards (2 Rows x 3 Columns) -->
+        <control type="panel" id="9000">
+            <left>120</left>
+            <top>180</top>
+            <width>1680</width>
+            <height>800</height>
+            <onleft>9000</onleft>
+            <onright>9000</onright>
+            <onup>9000</onup>
+            <ondown>9000</ondown>
+            <pagecontrol>-</pagecontrol>
+            <scrolltime tween="quadratic" easing="out">200</scrolltime>
+            <orientation>vertical</orientation>
+
+            <itemlayout width="540" height="380">
+                <control type="group">
+                    <left>20</left>
+                    <top>15</top>
+                    <width>500</width>
+                    <height>350</height>
+                    
+                    <!-- Card Background -->
+                    <control type="image">
+                        <left>0</left>
+                        <top>0</top>
+                        <width>500</width>
+                        <height>350</height>
+                        <texture border="15">colors/defaults.xml</texture>
+                        <colordiffuse>88121820</colordiffuse>
+                    </control>
+
+                    <!-- 3D Neon Icon -->
+                    <control type="image">
+                        <left>10</left>
+                        <top>10</top>
+                        <width>480</width>
+                        <height>280</height>
+                        <aspectratio align="center" aligny="center">keep</aspectratio>
+                        <texture>$INFO[ListItem.Icon]</texture>
+                    </control>
+
+                    <!-- Title Label -->
+                    <control type="label">
+                        <left>0</left>
+                        <top>295</top>
+                        <width>500</width>
+                        <height>40</height>
+                        <font>font20_title</font>
+                        <align>center</align>
+                        <textcolor>Pak9eenTextWhite</textcolor>
+                        <label>$INFO[ListItem.Label]</label>
+                    </control>
+                </control>
+            </itemlayout>
+
+            <focusedlayout width="540" height="380">
+                <control type="group">
+                    <left>10</left>
+                    <top>5</top>
+                    <width>520</width>
+                    <height>370</height>
+                    <animation type="Focus" reversible="false">
+                        <effect type="zoom" start="96" end="102" center="260,185" time="150"/>
+                    </animation>
+
+                    <!-- Glowing Neon Border Card -->
+                    <control type="image">
+                        <left>0</left>
+                        <top>0</top>
+                        <width>520</width>
+                        <height>370</height>
+                        <texture border="20">colors/defaults.xml</texture>
+                        <colordiffuse>dd00d2ff</colordiffuse>
+                    </control>
+
+                    <!-- 3D Neon Icon (Zoomed) -->
+                    <control type="image">
+                        <left>15</left>
+                        <top>15</top>
+                        <width>490</width>
+                        <height>290</height>
+                        <aspectratio align="center" aligny="center">keep</aspectratio>
+                        <texture>$INFO[ListItem.Icon]</texture>
+                    </control>
+
+                    <!-- Title Label (Cyber Neon Highlight) -->
+                    <control type="label">
+                        <left>0</left>
+                        <top>305</top>
+                        <width>520</width>
+                        <height>45</height>
+                        <font>font24_title</font>
+                        <align>center</align>
+                        <textcolor>Pak9eenCyberGreen</textcolor>
+                        <shadowcolor>ff000000</shadowcolor>
+                        <label>$INFO[ListItem.Label]</label>
+                    </control>
+                </control>
+            </focusedlayout>
+
+            <!-- 6 Official Pak9een Navigation Hub Items -->
+            <content>
+                <!-- 1. MALAYSIA TV -->
+                <item id="1">
+                    <label>MALAYSIA TV</label>
+                    <icon>icons/malaysia_tv.png</icon>
+                    <onclick>ActivateWindow(TVChannels)</onclick>
+                </item>
+
+                <!-- 2. INT. TV -->
+                <item id="2">
+                    <label>INT. TV</label>
+                    <icon>icons/int_tv.png</icon>
+                    <onclick>ActivateWindow(TVChannels)</onclick>
+                </item>
+
+                <!-- 3. MOVIES -->
+                <item id="3">
+                    <label>MOVIES</label>
+                    <icon>icons/movies.png</icon>
+                    <onclick>ActivateWindow(Videos,MovieTitles)</onclick>
+                </item>
+
+                <!-- 4. RETRO GAME -->
+                <item id="4">
+                    <label>RETRO GAME</label>
+                    <icon>icons/retro_game.png</icon>
+                    <onclick>ActivateWindow(Games)</onclick>
+                </item>
+
+                <!-- 5. SETTINGS -->
+                <item id="5">
+                    <label>SETTINGS</label>
+                    <icon>icons/settings.png</icon>
+                    <onclick>ActivateWindow(Settings)</onclick>
+                </item>
+
+                <!-- 6. PACKAGES (APP STORE) -->
+                <item id="6">
+                    <label>PACKAGES</label>
+                    <icon>icons/packages.png</icon>
+                    <onclick>ActivateWindow(AddonBrowser)</onclick>
+                </item>
+            </content>
+        </control>
+
+        <!-- Footer System Status -->
+        <control type="label">
+            <left>50</left>
+            <bottom>20</bottom>
+            <width>1820</width>
+            <height>30</height>
+            <align>center</align>
+            <font>font12</font>
+            <textcolor>Pak9eenTextDim</textcolor>
+            <label>Pak9een Entertainment Ecosystem | Powered by LibreELEC Intel J4125 Kiosk Edition</label>
+        </control>
+    </controls>
+</window>

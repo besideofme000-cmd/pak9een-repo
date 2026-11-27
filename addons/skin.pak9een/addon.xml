@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<addon id="skin.pak9een" version="1.0.0" name="Pak9een Cyber Skin" provider-name="Pak9een">
+    <requires>
+        <import addon="xbmc.gui" version="5.17.0"/>
+    </requires>
+    <extension point="xbmc.gui.skin" defaultthemename="Textures.xbt" debugging="false">
+        <res width="1920" height="1080" aspect="16:9" default="true" folder="xml"/>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en">Official White-Label Skin for Pak9een TVBox</summary>
+        <summary lang="ms">Skin Rasmi Berjenama Penuh untuk Pak9een TVBox</summary>
+        <description lang="en">Custom Cyber Dark theme with #00d2ff Neon Blue and Cyber Green accents. Designed specifically for GMKTEC NucBox KB1 Kiosk mode.</description>
+        <description lang="ms">Tema Cyber Dark tersuai dengan aksen Biru Neon #00d2ff dan Hijau Siber. Direka khas untuk mod Kiosk GMKTEC NucBox KB1.</description>
+        <platform>all</platform>
+        <license>Proprietary - Pak9een Ecosystem</license>
+        <assets>
+            <icon>icon.png</icon>
+            <fanart>fanart.jpg</fanart>
+        </assets>
+    </extension>
+</addon>

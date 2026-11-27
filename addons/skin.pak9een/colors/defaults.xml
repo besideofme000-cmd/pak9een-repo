@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<colors>
+    <!-- Pak9een Cyber Neon Dark Palette -->
+    <color name="Pak9eenNeonBlue">ff00d2ff</color>
+    <color name="Pak9eenCyberGreen">ff00ff88</color>
+    <color name="Pak9eenDarkBg">ff0a0e14</color>
+    <color name="Pak9eenCardBg">ff121820</color>
+    <color name="Pak9eenBorder">ff00d2ff</color>
+    <color name="Pak9eenTextWhite">ffffffff</color>
+    <color name="Pak9eenTextDim">ff8b9bb4</color>
+    <color name="Pak9eenGold">fff3c623</color>
+
+    <!-- Standard Kodi Mappings -->
+    <color name="Selected">ff00d2ff</color>
+    <color name="Focused">ff00ff88</color>
+    <color name="Disabled">ff555555</color>
+</colors>
