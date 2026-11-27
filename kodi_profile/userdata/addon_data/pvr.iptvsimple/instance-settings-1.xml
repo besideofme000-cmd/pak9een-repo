@@ -4,7 +4,7 @@
             <!-- Pak9een Curated M3U Playlist Location -->
             <setting id="m3uPathType" default="true">0</setting> <!-- 0 = Local File, 1 = Remote URL -->
             <setting id="m3uPath">/storage/.kodi/userdata/playlists/pak9een_master.m3u</setting>
-            <setting id="m3uUrl">https://raw.githubusercontent.com/pak9een-repo/repository.pak9een/main/m3u/pak9een_master.m3u</setting>
+            <setting id="m3uUrl">https://raw.githubusercontent.com/besideofme000-cmd/pak9een-repo/main/kodi_profile/userdata/playlists/pak9een_master.m3u</setting>
             <setting id="m3uCache" default="true">true</setting>
             <setting id="startNum" default="true">1</setting>
         </category>

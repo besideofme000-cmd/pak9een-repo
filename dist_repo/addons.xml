@@ -2,9 +2,9 @@
 <addons><addon id="repository.pak9een" name="Pak9een TVBox Repo" version="1.0.0" provider-name="Pak9een">
     <extension point="xbmc.addon.repository" name="Pak9een TVBox Official Repository">
         <dir>
-            <info compressed="false">https://raw.githubusercontent.com/pak9een-repo/repository.pak9een/main/repo/addons.xml</info>
-            <checksum>https://raw.githubusercontent.com/pak9een-repo/repository.pak9een/main/repo/addons.xml.md5</checksum>
-            <datadir zip="true">https://raw.githubusercontent.com/pak9een-repo/repository.pak9een/main/repo/</datadir>
+            <info compressed="false">https://raw.githubusercontent.com/besideofme000-cmd/pak9een-repo/main/dist_repo/addons.xml</info>
+            <checksum>https://raw.githubusercontent.com/besideofme000-cmd/pak9een-repo/main/dist_repo/addons.xml.md5</checksum>
+            <datadir zip="true">https://raw.githubusercontent.com/besideofme000-cmd/pak9een-repo/main/dist_repo/</datadir>
         </dir>
     </extension>
     <extension point="xbmc.addon.metadata">
