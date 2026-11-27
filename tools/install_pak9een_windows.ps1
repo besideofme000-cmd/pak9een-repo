@@ -11,6 +11,19 @@ $KodiAppdata = "$env:APPDATA\Kodi"
 $KodiProgramFiles = "$env:ProgramFiles\Kodi\kodi.exe"
 $SourceDir = Split-Path -Parent $PSScriptRoot
 
+# Jika dijalankan secara standalone/one-liner dari web:
+if (-not (Test-Path "$SourceDir\addons\skin.pak9een")) {
+    Write-Host "[*] Memuat turun pakej ekosistem Pak9een dari GitHub..." -ForegroundColor Yellow
+    $ZipUrl = "https://github.com/besideofme000-cmd/pak9een-repo/archive/refs/heads/main.zip"
+    $ZipPath = "$env:TEMP\pak9een-main.zip"
+    $ExtractPath = "$env:TEMP\pak9een-extracted"
+    
+    Invoke-WebRequest -Uri $ZipUrl -OutFile $ZipPath -UseBasicParsing
+    Expand-Archive -Path $ZipPath -DestinationPath $ExtractPath -Force
+    $SourceDir = "$ExtractPath\pak9een-repo-main"
+    Write-Host "[V] Pakej berjaya dimuat turun!" -ForegroundColor Green
+}
+
 # 1. Semak & Pasang Kodi v21 Omega (64-bit)
 if (-not (Test-Path $KodiProgramFiles)) {
     Write-Host "[*] Kodi belum dipasang. Memuat turun Kodi v21.2 Omega (x64)..." -ForegroundColor Yellow
